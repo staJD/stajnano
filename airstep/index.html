@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIRSTEP CTX | StajNano</title>
+<meta name="description" content="How to use the AIRSTEP CTX foot controller with StajNano: connecting, AIRSTEP Mode and Bank Jump in Options.">
+<meta name="robots" content="noindex"><!-- DRAFT: remove this line when the site goes live -->
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/images/icon-192.png">
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="wordmark" href="../index.html" aria-label="StajNano home">Staj<span class="nano">Nano</span></a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="../index.html">Home</a>
+      <a href="../connect/index.html">Connect</a>
+      <a href="../midi/index.html">MIDI</a>
+      <a href="../airstep/index.html" aria-current="page">AIRSTEP</a>
+      <a href="../support/index.html">Support</a>
+      <a href="../privacy/index.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main class="narrow">
+  <h1>AIRSTEP CTX</h1>
+  <p class="lead">StajNano works with the AIRSTEP CTX foot controller. When you change a preset or a bank with the AIRSTEP, the StajNano screen follows along.
+  This page shows how to set it up.</p>
+
+  <section>
+    <h2>Connect</h2>
+    <ol class="steps">
+      <li><strong>Switch on the AIRSTEP CTX and the Nano Cortex and connect them to each other.</strong></li>
+      <li><strong>Turn Bluetooth on</strong> in your phone or tablet.</li>
+      <li><strong>Open StajNano and tap the card</strong> that says <em>Tap to search</em>.</li>
+      <li><strong>Tap the AIRSTEP in the list.</strong> It has its own picture: a foot controller with five buttons. StajNano finds it the same way it
+      finds a Nano Cortex.</li>
+      <li><strong>Wait a moment.</strong> The logo screen reads the presets and the state, then the control page appears. The first connection is
+      described in more detail on the <a href="../connect/index.html">Connect</a> page.</li>
+    </ol>
+    <p>After that, switch on <strong>Auto-connect</strong> in Options and StajNano finds the AIRSTEP by itself the next time.</p>
+  </section>
+
+  <section>
+    <h2>Set up the options</h2>
+    <p>Open <strong>Options</strong> (the gear on the control page). The two AIRSTEP rows stand under <strong>Mode</strong>. Every row has an
+    <strong>i</strong> at its left that explains it in the app.</p>
+    <ol class="steps">
+      <li><strong>Mode &rarr; Bank. You must change Mode to Bank.</strong> If Mode is not Bank, StajNano does not show the information you want when you use the AIRSTEP. The
+      AIRSTEP counts the presets in banks of four: bank 1 is presets 1&ndash;4, bank 2 is presets 5&ndash;8, and so on, 16 banks in all. Bank mode in
+      StajNano uses the same cut.</li>
+      <li><strong>AIRSTEP Mode &rarr; On</strong> (see below).</li>
+      <li><strong>Bank Jump</strong>: choose which preset starts when you change the bank in StajNano (see below).</li>
+    </ol>
+    <p>Mode is applied when you leave Options with <strong>Back</strong>.</p>
+  </section>
+
+  <section>
+    <h2>AIRSTEP Mode</h2>
+    <p>The AIRSTEP changes banks by itself and does not change the four footswitch slots 1A, 1B, 2A and 2B of the pedal. So the preset you play can be
+    on none of the slots, and StajNano would show it in grey. AIRSTEP Mode solves that.</p>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Choice</th><th>What it does</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Off</strong></td><td>The default. Choose this if you do not use an AIRSTEP: nothing changes.</td></tr>
+        <tr><td><strong>On</strong></td><td>StajNano looks at the preset you play and shows its bank. Example: preset 7 shows bank 2, presets 5, 6, 7, 8. The four slots on
+        the pedal are not changed, so the sound is never cut.</td></tr>
+        <tr><td><strong>Auto Slots</strong></td><td>The bank of the preset you play is set on the four slots of the pedal, so the pedal&rsquo;s own footswitches follow too.
+        The pedal loads the preset one more time, so when the bank changes you hear the sound cut a little more.</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="notice">AIRSTEP Mode works <strong>only in Bank mode</strong>. If Mode is Preset or Song, StajNano does not show the bank information you want, so set Mode to <strong>Bank</strong> first.</div>
+  </section>
+
+  <section>
+    <h2>Bank Jump</h2>
+    <p>Which preset starts when you change the bank (Bank mode) or the song (Song mode) <em>in StajNano</em>.</p>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Choice</th><th>What it does</th></tr></thead>
+      <tbody>
+        <tr><td><strong>First slot</strong></td><td>The default. The first preset of the new bank or song, the one on slot 1A.</td></tr>
+        <tr><td><strong>Same slot</strong></td><td>The preset on the same slot. If you play the third preset of a bank, the third preset of the new bank starts. If the
+        preset you play is on none of the four slots, 1A starts.</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>Bank Jump only applies to changes you make in StajNano: the bank list, the song list, a swipe, and the previous / next switch of a foot pedal
+    connected to StajNano. The AIRSTEP and the pedal itself are not changed by it.</p>
+  </section>
+
+  <section>
+    <h2>Good to know</h2>
+    <ul class="clean">
+      <li>With no AIRSTEP, leave AIRSTEP Mode <strong>Off</strong> and Bank Jump on <strong>First slot</strong>: StajNano then behaves as before.</li>
+      <li>Switching effects with the AIRSTEP, or choosing its scenes, shows on the StajNano screen live.</li>
+      <li>This was tried on a Nano Cortex with NanOS 2.3.0. Other firmware versions have not been tried with the AIRSTEP.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav aria-label="Footer">
+      <a href="../support/index.html">Support</a>
+      <a href="../privacy/index.html">Privacy</a>
+      <a href="mailto:sk5054@hotmail.com">Contact</a>
+      <a href="https://stajd.github.io/stajpilot/" target="_blank" rel="noopener">StajPilot</a>
+    </nav>
+    <p>StajNano is an independent, unofficial app. It is not made, endorsed or supported by Neural DSP or Xsonic. Nano Cortex and Neural DSP are trademarks of Neural DSP Technologies; AIRSTEP is a trademark of its owner; Kemper and Kemper Profiler are trademarks of Kemper GmbH. All other product names and trademarks belong to their owners. StajNano is provided &ldquo;as is&rdquo;, without warranty of any kind. We do not guarantee that it works correctly with every Nano Cortex unit, foot controller or firmware version, and we are not responsible for any problem arising from its use.</p>
+    <p>&copy; 2026 StajNano</p>
+  </div>
+</footer>
+
+</body>
+</html>
