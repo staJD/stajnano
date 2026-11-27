@@ -37,6 +37,7 @@
       a complete stage rig.</p>
       <div class="buttons">
         <a class="button" href="#song-mode">Discover Song mode</a>
+        <a class="button ghost" href="#new">New in 1.0.4</a>
         <a class="button ghost" href="#get">Get the app</a>
         <a class="button ghost" href="connect/index.html">Connect your pedal</a>
       </div>
@@ -46,6 +47,52 @@
         alt="The StajNano control page: a noise gate and five effect tiles in their own colours, the amp and cab, the preset name Chorus Verse, six amp knobs, a tempo box and four footswitch slots."></div>
       <figcaption>The control page, drawn with sample data.</figcaption>
     </figure>
+  </section>
+
+  <section id="new">
+    <h2>New in version 1.0.4</h2>
+    <p class="lead">Setlists, scenes and two foot controllers at once. <strong>Version 1.0.4 is on its way to the stores.</strong></p>
+    <div class="gallery two">
+      <figure>
+        <div class="shot"><img src="assets/images/setlist.png" width="1408" height="792" loading="lazy" alt="The setlist page: five setlist tabs and fifteen places, nine of them holding songs in playing order, the second one marked as loaded."></div>
+        <figcaption>A setlist: your songs in the order you play them.</figcaption>
+      </figure>
+      <figure>
+        <div class="shot"><img src="assets/images/scenes.png" width="1408" height="792" loading="lazy" alt="The scene page of slot 1A: four scene tabs, six tiles for the gate and five effect places that are on or off, and a USE SCENE switch."></div>
+        <figcaption>Scenes: which blocks are on, four times over, for one slot of a song.</figcaption>
+      </figure>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <span class="tag blue">SETLIST</span>
+        <h3>Five setlists of fifteen songs</h3>
+        <p>A new fourth mode. Put your songs into places 1 to 15 in the order you play them. Previous and next go from one song of the set to the
+        following one, pass over empty places and stop at both ends, so a show never jumps back to its start.</p>
+      </div>
+      <div class="card">
+        <span class="tag violet">SCENES</span>
+        <h3>Four scenes for every slot</h3>
+        <p>For each slot of each song, say which of the gate and the five effect places are on. A scene switches them without loading the preset
+        again. Scenes work in Song and Setlist mode and are called from a foot controller (Program Change 77&ndash;80).</p>
+      </div>
+      <div class="card">
+        <span class="tag">FOOT PEDAL</span>
+        <h3>Two foot controllers at once</h3>
+        <p>Link two Bluetooth MIDI foot controllers together: for example one for the slots and songs, and one for scenes and effects.</p>
+      </div>
+      <div class="card">
+        <span class="tag green">TEMPO</span>
+        <h3>Global or per-preset tempo</h3>
+        <p>StajNano now follows your pedal&rsquo;s own tempo setting (pedal firmware 2.2 or later). With 2.3.0 or later you can switch between
+        GLOBAL and PRESET on the Tempo page. While the tempo is per preset, a song does not change it.</p>
+      </div>
+      <div class="card">
+        <span class="tag white">LANGUAGES</span>
+        <h3>Explanations in ten languages</h3>
+        <p>The &ldquo;i&rdquo; explanations in Options can be read in English, German, Spanish, French, Italian, Portuguese, Thai, Korean,
+        Japanese or simplified Chinese. You choose the language in Options. The words on the screens stay English.</p>
+      </div>
+    </div>
   </section>
 
   <section id="song-mode" class="spotlight">
@@ -62,9 +109,9 @@
       <ul class="checks">
         <li><strong>Songs, not preset numbers</strong>The footswitches say Verse, Chorus, Solo, Outro &mdash; the names you chose, in any language, even emoji.</li>
         <li><strong>One swipe, one song</strong>Swipe, or press a foot-pedal button, and the next song loads: its four presets and its tempo together.</li>
-        <li><strong>The tempo comes with it</strong>Every song carries its tempo and sets it for you. Prefer your own tempo? Switch it off in Options.</li>
+        <li><strong>The tempo comes with it</strong>Every song carries its tempo and sets it for you while the pedal uses one global tempo. Prefer your own tempo? Switch it off in Options.</li>
         <li><strong>Up to 25 songs</strong>Kept on your device. Edit them in seconds: pick the presets from the list, type the names, save.</li>
-        <li><strong>Back up, move, share</strong>Export your whole song list to a <code>.stajnano</code> file and import it on another phone or tablet.</li>
+        <li><strong>Back up, move, share</strong>Export your songs and setlists to a <code>.stajnano</code> file and import it on another phone or tablet.</li>
         <li><strong>Made for a foot pedal</strong>A Bluetooth MIDI foot pedal steps through your songs and presses the slots. See the <a href="midi/index.html">MIDI reference</a>.</li>
       </ul>
     </div>
@@ -96,7 +143,7 @@
   <section id="foot-controller">
     <h2>Add an inexpensive foot controller &mdash; and the stage is set.</h2>
     <p class="lead">Connect a cheap Bluetooth MIDI foot controller, such as the <strong>M-VAVE Chocolate</strong>, to StajNano and your feet run the whole
-    show. No cable to the Nano Cortex, no computer, nothing else to carry.</p>
+    show. No cable to the Nano Cortex, no computer, nothing else to carry. From version 1.0.4 you can link two of them at once.</p>
 
     <div class="origin">
       <h3>The smart switch: set it up once, use it in every mode</h3>
@@ -110,6 +157,7 @@
           <tr><td>Preset</td><td>previous preset</td><td>next preset</td></tr>
           <tr><td>Bank</td><td>previous bank of four presets</td><td>next bank of four presets</td></tr>
           <tr><td>Song</td><td>previous song, with its presets and tempo</td><td>next song, with its presets and tempo</td></tr>
+          <tr><td>Setlist</td><td>previous song of the setlist (stops at the first)</td><td>next song of the setlist (stops at the last)</td></tr>
         </tbody>
       </table>
     </div>
@@ -152,6 +200,11 @@
         <h3>Gate, effects, amp, cab</h3>
         <p>Switch any block on or off, or flip it, from your feet.</p>
       </div>
+      <div class="card">
+        <span class="tag violet">SCENES</span>
+        <h3>Four scenes</h3>
+        <p>Call the scenes of the slot you are on, in Song and Setlist mode. From version 1.0.4.</p>
+      </div>
     </div>
     <p>Setting it up takes a minute: Options &rarr; BT Pedal &rarr; On, pick your foot controller, set the channel. Every message is in the
     <a href="midi/index.html">MIDI reference</a>.</p>
@@ -174,11 +227,11 @@
         the value you are touching, with a slider for fine changes.</p>
       </div>
       <div class="card">
-        <span class="tag green">PRESET &middot; BANK &middot; SONG</span>
-        <h3>Three ways to move</h3>
+        <span class="tag green">PRESET &middot; BANK &middot; SONG &middot; SETLIST</span>
+        <h3>Four ways to move</h3>
         <p>Preset mode steps through presets. Bank mode puts four presets on the footswitches at once. <a href="#song-mode">Song mode</a> loads a whole
-        song: its four presets and its tempo. Swipe left or right below the effects to go to the next or previous one, or tap the number tile
-        at the left of the name for the whole list of presets, banks or songs.</p>
+        song: its four presets and its tempo. <a href="#new">Setlist mode</a> plays your songs in the order of the set. Swipe left or right below the effects to go to the next or previous one, or tap the number tile
+        at the left of the name for the whole list of presets, banks or songs, or for the setlist.</p>
       </div>
       <div class="card">
         <span class="tag white">TUNER</span>
@@ -189,7 +242,7 @@
       <div class="card">
         <span class="tag blue">SMART SWITCH</span>
         <h3>Two buttons, every mode</h3>
-        <p>One previous and one next message work in Preset, Bank and Song mode alike: the same MIDI setting, the right job. No complicated
+        <p>One previous and one next message work in Preset, Bank, Song and Setlist mode alike: the same MIDI setting, the right job. No complicated
         MIDI setup, and nothing to change when you change mode.</p>
       </div>
       <div class="card">
@@ -238,6 +291,12 @@
         <p>The blue tile with a music note shows the song number. Tap it to open the song list, then tap a song to load it. Long-press a song in the
         list to edit it.</p>
         <p><strong>Long-press a footswitch slot</strong> to edit the song you are on: its name, tempo and presets.</p>
+      </div>
+      <div class="card">
+        <span class="tag blue">SETLIST</span>
+        <h3>Setlist mode</h3>
+        <p>The blue tile shows the setlist and the place in it. Tap it to open the setlist, then tap a song to load it.</p>
+        <p><strong>Long-press a place</strong> in the setlist to choose which song of your song list stands there, or to empty it.</p>
       </div>
       <div class="card">
         <span class="tag">SAVE</span>

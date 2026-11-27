@@ -183,3 +183,5 @@ ul.clean li { margin-bottom: .35em; }
 }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.gallery + .grid { margin-top: 28px; }

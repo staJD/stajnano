@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MIDI reference | StajNano</title>
-<meta name="description" content="The MIDI messages StajNano understands from a Bluetooth foot pedal: Program Change for previous, next and the four slots, Control Change for the blocks.">
+<meta name="description" content="The MIDI messages StajNano understands from a Bluetooth foot pedal: Program Change for previous, next, the four slots, tap tempo and scenes, Control Change for the blocks.">
 <meta name="robots" content="noindex"><!-- DRAFT: remove this line when the site goes live -->
 <meta name="theme-color" content="#000000">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon-32.png">
@@ -35,10 +35,11 @@
   <section>
     <h2>Set up</h2>
     <div class="notice"><strong>The quickest setup:</strong> program two buttons of your foot controller to send Program Change <strong>70</strong>
-    (previous) and <strong>75</strong> (next) on the StajNano channel. That is all. The smart switch does the right thing in Preset, Bank and Song mode, so
+    (previous) and <strong>75</strong> (next) on the StajNano channel. That is all. The smart switch does the right thing in Preset, Bank, Song and Setlist mode, so
     the same two buttons work in every mode and you never reprogram the controller when you change mode.</div>
     <ul class="clean">
       <li>Options &rarr; <strong>BT Pedal</strong> &rarr; <strong>On</strong>, then pick your foot pedal (for example an M-VAVE Chocolate or a CME WIDI).</li>
+      <li>From version 1.0.4, <strong>two</strong> foot pedals can be linked at once. Both are heard on the same StajNano Channel.</li>
       <li>Options &rarr; <strong>StajNano Channel</strong> (1&ndash;16, default 1): StajNano only listens on this MIDI channel.</li>
       <li>Set the foot pedal to send on that channel. Program Change and Control Change are used; notes are ignored.</li>
       <li><strong>Numbers are the values on the wire</strong> (0&ndash;127). A foot pedal that counts programs from 1 shows 71 for the wire value 70, so
@@ -65,6 +66,9 @@
     <p>A to D pick the four presets of the song; a long press on A or D goes to the previous or next song (in Preset or Bank mode, to the previous or
     next preset or bank). Played like this, it gets you through a whole live show. The long presses of B and C stay free, for example for tap tempo
     (PC 76). Set the buttons in the foot controller&rsquo;s own app, on the channel you chose in StajNano.</p>
+    <h3>With a second pedal (version 1.0.4)</h3>
+    <p>A second Chocolate can take the scenes and the effects: one button group sending Program Change 77, 78, 79 and 80 (scenes 1 to 4), and
+    another sending Control Change 71, 72, 73 and 74 with value 2 (switch FX 1 to FX 4).</p>
   </section>
 
   <section>
@@ -80,27 +84,37 @@
         <tr><td>74</td><td>Press slot <strong>2B</strong></td></tr>
         <tr><td>75</td><td>Smart switch, <strong>next</strong></td></tr>
         <tr><td>76</td><td><strong>Tap tempo</strong>: one tap, like a tap on the BPM box</td></tr>
+        <tr><td>77</td><td><strong>Scene 1</strong> of the song slot you are on (version 1.0.4)</td></tr>
+        <tr><td>78</td><td>Scene 2</td></tr>
+        <tr><td>79</td><td>Scene 3</td></tr>
+        <tr><td>80</td><td>Scene 4</td></tr>
       </tbody>
     </table>
     </div>
     <h3>Smart switch</h3>
-    <p>One pair of messages, three jobs: <em>previous</em> and <em>next</em> follow the mode chosen in Options, exactly like a swipe on the control page.</p>
+    <p>One pair of messages, four jobs: <em>previous</em> and <em>next</em> follow the mode chosen in Options, exactly like a swipe on the control page.</p>
     <div class="table-wrap">
     <table>
       <thead><tr><th>Mode</th><th>Previous (70)</th><th>Next (75)</th></tr></thead>
       <tbody>
         <tr><td>Preset</td><td>previous preset</td><td>next preset</td></tr>
         <tr><td>Bank</td><td>previous bank (its four presets go on the footswitches)</td><td>next bank</td></tr>
-        <tr><td>Song</td><td>previous song (its four presets and, when Options &rarr; Song Tempo is On, its tempo)</td><td>next song</td></tr>
+        <tr><td>Song</td><td>previous song (its four presets and, when Options &rarr; Song Tempo is On and the pedal&rsquo;s tempo is global, its tempo)</td><td>next song</td></tr>
+        <tr><td>Setlist</td><td>previous filled place of the setlist (version 1.0.4)</td><td>next filled place</td></tr>
       </tbody>
     </table>
     </div>
-    <p>After the last one comes the first, and before the first comes the last. The message is dropped while the pedal is not connected, while the
+    <p>In Preset, Bank and Song mode, after the last one comes the first, and before the first comes the last. A setlist stops at both ends. The message is dropped while the pedal is not connected, while the
     last change is still loading, and while the tuner is on.</p>
     <h3>Slots</h3>
-    <p>PC 71&ndash;74 do what a tap on that slot does. In Song mode the slots are the shown song&rsquo;s. They are not held back while a change is
+    <p>PC 71&ndash;74 do what a tap on that slot does. In Song and Setlist mode the slots are the shown song&rsquo;s. They are not held back while a change is
     loading (the last press wins), but they are dropped without a connection, while the tuner is on, for 1B and 2B when the pedal is not in its
     4-preset mode, and for a slot that holds no preset.</p>
+    <h3>Scenes</h3>
+    <p>A scene is set for each slot of a song in the song editor (<strong>SCENE</strong>): which of the gate and FX 1 to FX 5 are on. PC 77&ndash;80
+    apply scene 1 to 4 of the slot whose preset is loaded, without loading the preset again. Nothing happens outside Song and Setlist mode, when
+    the loaded preset is on none of the song&rsquo;s slots, when that scene is switched off in the editor, or while the tuner is on. An empty
+    effect slot is left alone.</p>
     <h3>Tap tempo</h3>
     <p>PC 76 is one tap, exactly like a tap on the BPM box of the control page, and taps from the box and from the foot pedal count together. Press it
     in time with the music: from the second press on, the tempo follows (60000 divided by the mean gap of the last six presses, held to 40&ndash;240).

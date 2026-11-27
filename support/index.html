@@ -47,13 +47,14 @@
       <summary>Is Song mode part of the Nano Cortex? Are my songs stored on it?</summary>
       <p>No. Song mode is StajNano&rsquo;s own feature. The Nano Cortex does not know about songs and does not store them: your songs live in StajNano,
       on your phone or tablet, and Song mode works only while you use the Nano Cortex together with StajNano. When you load a song, StajNano puts
-      its four presets on the footswitches and sets the tempo (you can switch the tempo off in Options &rarr; Song Tempo).</p>
+      its four presets on the footswitches and sets the tempo (you can switch the tempo off in Options &rarr; Song Tempo; a song also leaves the tempo
+      alone while your pedal keeps it per preset).</p>
     </details>
     <details>
       <summary>Do I need a foot controller?</summary>
       <p>No, everything works from the screen. But an inexpensive Bluetooth MIDI foot controller, such as the M-VAVE Chocolate, lets your feet step
       through your songs, press the four slots, tap the tempo and switch the blocks. Two buttons are enough to start: program one to send Program
-      Change 70 (previous) and one to send 75 (next). This &ldquo;smart switch&rdquo; steps through presets, banks or songs, whichever mode you are in,
+      Change 70 (previous) and one to send 75 (next). This &ldquo;smart switch&rdquo; steps through presets, banks, songs or a setlist, whichever mode you are in,
       so the same setting works in every mode. See the <a href="../midi/index.html">MIDI reference</a>.</p>
     </details>
     <details>
@@ -61,6 +62,16 @@
       <p>This is the setup we recommend most for doing everything live with a single Nano Cortex. Program A, B, C and D to send Program Change 71, 72, 73 and 74 (the slots 1A, 1B, 2A and 2B), and a long press on A to send 70 (previous) and on D
       to send 75 (next). A to D then pick the four presets of the song, and a long press moves to the previous or next song. See the
       <a href="../midi/index.html">MIDI reference</a>.</p>
+    </details>
+    <details>
+      <summary>What are setlists and scenes? (version 1.0.4)</summary>
+      <p>A <strong>setlist</strong> is up to fifteen of your songs in the order you play them; there are five setlists. <strong>Scenes</strong> are
+      four settings of which blocks are on, for each slot of each song. Scenes are called from a Bluetooth MIDI foot controller (Program Change
+      77&ndash;80); there are no scene buttons on the screen.</p>
+    </details>
+    <details>
+      <summary>Can I use two foot controllers? (version 1.0.4)</summary>
+      <p>Yes. Open Options &rarr; BT Pedal and link up to two. Both are heard on the same StajNano Channel.</p>
     </details>
     <details>
       <summary>Can I try StajNano without a pedal?</summary>
@@ -77,7 +88,8 @@
     <details>
       <summary>Where are my songs kept? How do I back them up?</summary>
       <p>Songs stay on your device, never on the pedal and never on a server. On the song list, <strong>EXPORT</strong> saves all of them in one
-      <code>.stajnano</code> file where you choose, and <strong>IMPORT</strong> replaces the list with the songs of such a file, after asking you.
+      <code>.stajnano</code> file where you choose (from version 1.0.4 with your setlists), and <strong>IMPORT</strong> replaces what you have with the
+      contents of such a file, after asking you.
       That is also how you move your songs to another phone or tablet.</p>
     </details>
     <details>
